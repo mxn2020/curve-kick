@@ -1,0 +1,14 @@
+{
+  "title": "Curve Kick",
+  "hint": "Drag and release to kick. Arrows aim and curl, Space kicks. Buttons do the same.",
+  "aimLeft": "Aim L",
+  "aimRight": "Aim R",
+  "curlLeft": "Curl L",
+  "curlRight": "Curl R",
+  "kick": "Kick",
+  "restart": "Restart",
+  "again": "Play again",
+  "goal": "Goal",
+  "miss": "Miss",
+  "ready": "Set aim and curl"
+}
