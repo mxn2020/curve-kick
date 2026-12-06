@@ -48,6 +48,7 @@ export function paint(world: World, match: Match): void {
   world.shadow.position.set(x, 0.035, z);
   const lift = Math.min(1.4, y / 3);
   world.shadow.scale.setScalar(1 + lift);
+  world.keeper.position.x = match.keeperX;
   const aiming = match.phase === "aim";
   world.arrow.visible = aiming;
   world.arrow.position.set(0, 0.04, tune.ballZ);

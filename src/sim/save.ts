@@ -15,6 +15,7 @@ export function loadMatch(): Match {
     note: config.texts.ready,
     noteLeft: 2,
     shot: null,
+    keeperX: 0,
   };
   if (saved && saved.taken > 0 && saved.taken < config.match.kicks) {
     match.goals = saved.goals;

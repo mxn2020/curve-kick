@@ -7,6 +7,7 @@ export interface World {
   scene: THREE.Scene;
   camera: THREE.PerspectiveCamera;
   ball: THREE.Mesh;
+  keeper: THREE.Group;
   shadow: THREE.Mesh;
   arrow: THREE.Group;
   dots: THREE.Mesh[];
@@ -41,8 +42,17 @@ export function makeWorld(canvas: HTMLCanvasElement): World {
   for (const dot of dots) {
     scene.add(dot);
   }
+  const keeper = new THREE.Group();
+  const km = new THREE.MeshLambertMaterial({ color: 0xb61537 });
+  const kb = new THREE.Mesh(new THREE.BoxGeometry(config.match.keeper.half * 2, 1.5, 0.4), km);
+  kb.position.y = 0.9;
+  const kh = new THREE.Mesh(new THREE.SphereGeometry(0.3, 14, 10), new THREE.MeshLambertMaterial({ color: 0xf2c9a0 }));
+  kh.position.y = 1.85;
+  keeper.add(kb, kh);
+  keeper.position.z = config.match.goalZ + 0.3;
+  scene.add(keeper);
   const look = new THREE.Vector3();
-  return { renderer, scene, camera, ball, shadow, arrow, dots, look };
+  return { renderer, scene, camera, ball, keeper, shadow, arrow, dots, look };
 }
 
 function makeBall(): THREE.Mesh {

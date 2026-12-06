@@ -20,7 +20,10 @@ export interface Shot extends Body {
   age: number;
   linger: number;
   scored: boolean;
+  saved: boolean;
   done: boolean;
+  keeperTarget: number;
+  keeperSpeed: number;
 }
 
 export interface Match {
@@ -33,6 +36,7 @@ export interface Match {
   note: string;
   noteLeft: number;
   shot: Shot | null;
+  keeperX: number;
 }
 
 export interface SaveShape {

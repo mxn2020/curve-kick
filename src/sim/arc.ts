@@ -19,7 +19,10 @@ export function launchShot(yaw: number, curl: number): Shot {
     age: 0,
     linger: 0,
     scored: false,
+    saved: false,
     done: false,
+    keeperTarget: 0,
+    keeperSpeed: 0,
   };
 }
 

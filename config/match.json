@@ -24,5 +24,20 @@
   "netDepth": 1.5,
   "previewSteps": 12,
   "previewDt": 0.12,
-  "substeps": 4
+  "substeps": 4,
+  "keeper": {
+    "half": 0.75,
+    "height": 1.95,
+    "speed0": 0.6,
+    "speedStep": 0.4,
+    "delay": 0.25,
+    "homes": [
+      1.2,
+      -1.4,
+      0.8,
+      -0.7,
+      1.0
+    ]
+  },
+  "goalsToWin": 3
 }

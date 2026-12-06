@@ -141,3 +141,9 @@ button:focus-visible {
   #toast { bottom: 168px; font-size: 14px; }
   #panel { inset: 78px 8px 156px; }
 }
+
+#card { position: fixed; z-index: 5; left: 50%; top: 18%; transform: translateX(-50%); width: min(360px, 88vw); background: var(--brand-surface); border: 1px solid var(--brand-border); border-radius: 14px; padding: 14px 16px; box-shadow: 0 8px 28px #0003; }
+#card[hidden] { display: none; }
+#card h2 { margin: 0 0 6px; font-size: 20px; }
+#card ol { margin: 0 0 12px; padding-inline-start: 20px; font-size: 14px; line-height: 1.4; }
+#card button { width: 100%; min-height: 46px; font-size: 16px; font-weight: 600; touch-action: manipulation; }
