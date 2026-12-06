@@ -14,7 +14,7 @@
   "goalZ": -16,
   "goalHalf": 3.66,
   "goalHeight": 2.44,
-  "postRadius": 0.12,
+  "postRadius": 0.25,
   "pitchHalf": 14,
   "maxYaw": 0.55,
   "yawRate": 0.7,
@@ -28,15 +28,15 @@
   "keeper": {
     "half": 0.75,
     "height": 1.95,
-    "speed0": 0.6,
-    "speedStep": 0.4,
+    "speed0": 0.5,
+    "speedStep": 0.3,
     "delay": 0.25,
     "homes": [
       1.2,
       -1.4,
       0.8,
       -0.7,
-      1.0
+      1
     ]
   },
   "goalsToWin": 3
